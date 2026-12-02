@@ -8,7 +8,7 @@
   "descZh": "常见于全球月活榜单前列的十个社交平台；中段为各站官方的热门内容、排行或创作者相关入口（非第三方新闻聚合）。",
   "h1En": "Global social platforms (MAU leaders)",
   "h1Zh": "全球社交平台前十（月活口径）",
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "editorialHtmlEn": "<p>Ordering follows Data.ai / We Are Social style global social-app rankings — not endorsement of any product policy.</p><p>MAU figures trail press cycles by months; national-only messengers and tiny niche networks are skipped so this row stays readable. Hot mix below is RSS-fed — titles often stay English at the source.</p><p>Last reviewed: <strong>2026-05-19</strong>. Adult-only or unmoderated communities are excluded from the top row by default.</p><p>Hot mix shows official blog headlines, not a scrape of user timelines.</p>",
   "editorialHtmlZh": "<p>顺序参考 Data.ai、We Are Social 等「全球社交应用月活」常见前十；不代表对任一产品政策的背书。</p><p>月活统计往往滞后数月；纯国内闭环或体量过小的网络一般不塞进前十行，以免列表噪声过大。下方 Hot mix 为 RSS 自动合并，标题常保留来源站英文。</p><p>最近核对：<strong>2026-05-19</strong>。成人向或缺乏公开治理信息的社区默认不进入前十行。</p><p>Hot mix 只收各站官方博客标题，不抓用户时间线。</p>",
   "rankTitleEn": "Global top 10 (social)",
@@ -24,6 +24,60 @@
   "hotMixLeadEn": "Auto-merged from public RSS when you run npm run fetch-hub-news (about.fb.com, Google’s YouTube blog, Meta engineering posts matching Instagram/Reels/Threads, TechCrunch social tags, LinkedIn headlines via TechCrunch). Titles are usually English.",
   "hotMixLeadZh": "运行 npm run fetch-hub-news 时从公开 RSS 合并写入：Meta / Facebook 新闻室、Google 博客 YouTube 线、工程博客（筛 Instagram / Reels / Threads）、TechCrunch 社交标签、领英相关报道等。标题多为英文原文。",
   "hotMixItems": [
+    {
+      "titleEn": "Look back at your year with YouTube Recap",
+      "titleZh": "Look back at your year with YouTube Recap",
+      "url": "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/",
+      "date": "2026-12-01",
+      "source": "YouTube",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp",
+      "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp"
+    },
+    {
+      "titleEn": "YouTube’s 2026 end-of-year lists are here",
+      "titleZh": "YouTube’s 2026 end-of-year lists are here",
+      "url": "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/",
+      "date": "2026-12-01",
+      "source": "YouTube",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp",
+      "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp"
+    },
+    {
+      "titleEn": "New Ways to Find, Start, and Join Communities on Threads",
+      "titleZh": "New Ways to Find, Start, and Join Communities on Threads",
+      "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
+      "date": "2026-12-01",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Threads-is-Built-For-Communities_Thumbnail.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Threads-is-Built-For-Communities_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "YouTube launches year-end recaps for videos and music",
+      "titleZh": "YouTube launches year-end recaps for videos and music",
+      "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
+      "date": "2026-12-01",
+      "source": "TechCrunch",
+      "image": "",
+      "imageSource": ""
+    },
+    {
+      "titleEn": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+      "titleZh": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+      "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+      "date": "2026-11-30",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-17.52.58.jpeg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-17.52.58.jpeg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
+      "titleZh": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
+      "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
+      "date": "2026-11-27",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/11/Horizontal-Video.png?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/Horizontal-Video.png?fit=890%2C501"
+    },
     {
       "titleEn": "Meta brings its Muse AI assistant directly into Instagram DMs",
       "titleZh": "Meta brings its Muse AI assistant directly into Instagram DMs",
@@ -124,24 +178,6 @@
       "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/11/Meta-Scaling-Techniques-image-2-3.png"
     },
     {
-      "titleEn": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
-      "titleZh": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
-      "url": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/",
-      "date": "2026-11-18",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/11/ad846cce-d851-423a-a491-374201cd55ba.png?fit=960%2C540",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/ad846cce-d851-423a-a491-374201cd55ba.png?fit=960%2C540"
-    },
-    {
-      "titleEn": "Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone",
-      "titleZh": "Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone",
-      "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/",
-      "date": "2026-11-17",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/11/AU_Jolly_Surfer_Horizontal.png?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/AU_Jolly_Surfer_Horizontal.png?fit=890%2C501"
-    },
-    {
       "titleEn": "Meta launches Direct, a stand-alone messaging app for Instagram",
       "titleZh": "Meta launches Direct, a stand-alone messaging app for Instagram",
       "url": "https://techcrunch.com/2026/11/17/meta-launches-direct-a-standalone-messaging-app-for-instagram/",
@@ -158,15 +194,6 @@
       "source": "TechCrunch",
       "image": "",
       "imageSource": ""
-    },
-    {
-      "titleEn": "An Update on the Content We Recommend on Instagram in India",
-      "titleZh": "An Update on the Content We Recommend on Instagram in India",
-      "url": "https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india/",
-      "date": "2026-11-17",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=890%2C501"
     },
     {
       "titleEn": "Instagram now lets creators add Amazon affiliate links in reels and feed posts",
@@ -191,33 +218,6 @@
       "titleZh": "YouTube streaming data returns to Billboard charts, ending major disagreement",
       "url": "https://techcrunch.com/2026/11/09/youtube-streaming-data-returns-to-billboard-charts-ending-major-disagreement/",
       "date": "2026-11-09",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Meta expands Instagram’s AI age-guessing tech globally",
-      "titleZh": "Meta expands Instagram’s AI age-guessing tech globally",
-      "url": "https://techcrunch.com/2026/11/09/meta-expands-instagrams-ai-age-guessing-tech-globally/",
-      "date": "2026-11-09",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "If Snap’s Specs are still ridiculously expensive, they’re also a lot more comfortable than they used to be",
-      "titleZh": "If Snap’s Specs are still ridiculously expensive, they’re also a lot more comfortable than they used to be",
-      "url": "https://techcrunch.com/2026/11/08/if-snaps-specs-are-still-ridiculously-expensive-theyre-also-a-lot-more-comfortable-than-they-used-to-be/",
-      "date": "2026-11-08",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Meta, Google, and TikTok sue California AG over teen social media law",
-      "titleZh": "Meta, Google, and TikTok sue California AG over teen social media law",
-      "url": "https://techcrunch.com/2026/11/05/meta-google-and-tiktok-sue-california-ag-over-teen-social-media-law/",
-      "date": "2026-11-06",
       "source": "TechCrunch",
       "image": "",
       "imageSource": ""
