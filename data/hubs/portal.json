@@ -8,7 +8,7 @@
   "descZh": "常年出现在全球网站流量榜单前列的十个入口，每站三条官网或产品博文外链。",
   "h1En": "Where the world’s traffic piles up",
   "h1Zh": "全球流量前十站点",
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "editorialHtmlEn": "<p>Order follows the usual Similarweb / Cloudflare Radar style “most visited” lists — not my private click log.</p><p>These tables lag reality (methodology and geography change); I realign when major annual reports ship, not minute-by-minute. The “more” block lists regional portals that rarely sit in a single global top-10 slice.</p><p>Last reviewed: <strong>2026-05-19</strong>. I drop a domain if it disappears from major public traffic tables for two reporting cycles or if the landing URL changes without a clear successor. No paid placement in the top ten.</p><p>I use this page to open a familiar homepage when a headline mentions “the portal wars” — not as an analytics dashboard. If you need live rankings, go to the vendors’ own reports.</p>",
   "editorialHtmlZh": "<p>顺序按 Similarweb、Cloudflare Radar 一类公开「全球访问量」榜单常见名次整理，不是我个人的点击统计。</p><p>公开榜单本身有滞后与口径差异（地区、桌面/移动权重等）；本站只在较大版本或明显梯队变化时顺手改顺序，不做实时排名承诺。下面「更多」收的是常出现在地区榜、但不易与单一全球前十直接对齐的门户入口。</p><p>最近核对：<strong>2026-05-19</strong>。若某域名连续两轮在主要公开流量表中缺席，或官网入口变更且无明确继任页，会从列表移除。前十不接受付费收录。</p><p>我自己用来在新闻提到「门户之争」时快速点开熟悉首页，不是流量分析后台；要看实时排名请去各机构自己的报告。</p>",
   "rankTitleEn": "Global top 10 (traffic)",
@@ -116,22 +116,22 @@
       "labelZh": "Google",
       "items": [
         {
-          "titleEn": "How agents are reshaping software engineering",
-          "titleZh": "How agents are reshaping software engineering",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-          "date": "2026-11-30"
+          "titleEn": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "titleZh": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "We're rolling out a new model training control for Search Services History.",
-          "titleZh": "We're rolling out a new model training control for Search Services History.",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "date": "2026-11-30"
+          "titleEn": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "titleZh": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "How Gemini is changing the game for Golden State's organization and fans.",
-          "titleZh": "How Gemini is changing the game for Golden State's organization and fans.",
-          "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-          "date": "2026-11-24"
+          "titleEn": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "titleZh": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "date": "2026-12-07"
         }
       ],
       "hotSearchPills": [
@@ -193,6 +193,12 @@
       "labelZh": "YouTube",
       "items": [
         {
+          "titleEn": "Stay ahead of culture with YouTube Insights.",
+          "titleZh": "Stay ahead of culture with YouTube Insights.",
+          "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+          "date": "2026-12-03"
+        },
+        {
           "titleEn": "Look back at your year with YouTube Recap",
           "titleZh": "Look back at your year with YouTube Recap",
           "url": "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/",
@@ -203,12 +209,6 @@
           "titleZh": "YouTube’s 2026 end-of-year lists are here",
           "url": "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/",
           "date": "2026-12-01"
-        },
-        {
-          "titleEn": "Win the holiday shopping season with November’s Demand Gen Drop.",
-          "titleZh": "Win the holiday shopping season with November’s Demand Gen Drop.",
-          "url": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
-          "date": "2026-11-18"
         }
       ],
       "hotSearchPills": [
@@ -290,22 +290,22 @@
       "labelZh": "Facebook",
       "items": [
         {
-          "titleEn": "New Ways to Find, Start, and Join Communities on Threads",
-          "titleZh": "New Ways to Find, Start, and Join Communities on Threads",
-          "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
-          "date": "2026-12-01"
+          "titleEn": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+          "titleZh": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+          "url": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
-          "titleZh": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
-          "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
-          "date": "2026-11-30"
+          "titleEn": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+          "titleZh": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+          "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
-          "titleZh": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
-          "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
-          "date": "2026-11-27"
+          "titleEn": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+          "titleZh": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+          "url": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
+          "date": "2026-12-08"
         }
       ],
       "hotSearchPills": [
@@ -387,22 +387,22 @@
       "labelZh": "Instagram",
       "items": [
         {
-          "titleEn": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-          "titleZh": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-          "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
-          "date": "2026-11-18"
+          "titleEn": "Meta Is Contributing Velox to the Linux Foundation",
+          "titleZh": "Meta Is Contributing Velox to the Linux Foundation",
+          "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+          "date": "2026-12-07"
         },
         {
-          "titleEn": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
-          "titleZh": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
-          "url": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/",
-          "date": "2026-11-18"
+          "titleEn": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+          "titleZh": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+          "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+          "date": "2026-12-07"
         },
         {
-          "titleEn": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
-          "titleZh": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
-          "url": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
-          "date": "2026-11-13"
+          "titleEn": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+          "titleZh": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+          "date": "2026-12-04"
         }
       ],
       "hotSearchPills": [
@@ -566,22 +566,22 @@
       "labelZh": "维基百科",
       "items": [
         {
-          "titleEn": "Diff updates – Late 2026",
-          "titleZh": "Diff updates – Late 2026",
-          "url": "https://diff.wikimedia.org/2026/12/01/diff-updates-late-2026/",
-          "date": "2026-12-01"
+          "titleEn": "OpenSpeaks Archives, a public language archive with a new home (part 1)",
+          "titleZh": "OpenSpeaks Archives, a public language archive with a new home (part 1)",
+          "url": "https://diff.wikimedia.org/2026/12/08/openspeaks-archives-a-public-language-archive-with-a-new-home-part-1/",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "Wikimedia conferences 2027: Building connections and a shared experience",
-          "titleZh": "Wikimedia conferences 2027: Building connections and a shared experience",
-          "url": "https://diff.wikimedia.org/2026/12/01/wikimedia-conferences-2027-building-connections-and-a-shared-experience/",
-          "date": "2026-12-01"
+          "titleEn": "Tech News 2026 – Issue 50",
+          "titleZh": "Tech News 2026 – Issue 50",
+          "url": "https://diff.wikimedia.org/2026/12/08/tech-news-2026-issue-50/",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "Wikipedia’s most-read articles of 2026",
-          "titleZh": "Wikipedia’s most-read articles of 2026",
-          "url": "https://wikimediafoundation.org/news/2026/12/01/wikipedia-most-read-articles-2026/",
-          "date": "2026-12-01"
+          "titleEn": "Behind the Lens: My Experience Coordinating Wiki Loves Monuments 2026 in Morocco",
+          "titleZh": "Behind the Lens: My Experience Coordinating Wiki Loves Monuments 2026 in Morocco",
+          "url": "https://diff.wikimedia.org/2026/12/08/behind-the-lens-my-experience-coordinating-wiki-loves-monuments-2026-in-morocco/",
+          "date": "2026-12-08"
         }
       ],
       "hotSearchPills": [
@@ -663,6 +663,12 @@
       "labelZh": "Reddit",
       "items": [
         {
+          "titleEn": "Reddit tightens teens’ access to chat, mature content, and more",
+          "titleZh": "Reddit tightens teens’ access to chat, mature content, and more",
+          "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+          "date": "2026-12-07"
+        },
+        {
           "titleEn": "Reddit is turning user conversations into AI-powered product reviews",
           "titleZh": "Reddit is turning user conversations into AI-powered product reviews",
           "url": "https://techcrunch.com/2026/11/10/reddit-is-turning-user-conversations-into-ai-powered-product-reviews/",
@@ -673,12 +679,6 @@
           "titleZh": "Reddit tests ads in search results as traffic declines and growth concerns mount",
           "url": "https://techcrunch.com/2026/11/03/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount/",
           "date": "2026-11-03"
-        },
-        {
-          "titleEn": "As search traffic dries up, Reddit announces it’s shifting to a logged-in experience",
-          "titleZh": "As search traffic dries up, Reddit announces it’s shifting to a logged-in experience",
-          "url": "https://techcrunch.com/2026/10/29/as-search-traffic-dries-up-reddit-announces-its-shifting-to-a-logged-in-experience/",
-          "date": "2026-10-29"
         }
       ],
       "hotSearchPills": [
@@ -750,22 +750,22 @@
       "labelZh": "亚马逊",
       "items": [
         {
-          "titleEn": "Amazon launches Discovery Labs to find new materials faster",
-          "titleZh": "Amazon launches Discovery Labs to find new materials faster",
-          "url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research?utm_source=rss",
-          "date": "2026-12-01"
+          "titleEn": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
+          "titleZh": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
+          "url": "https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery?utm_source=rss",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
-          "titleZh": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
-          "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
-          "date": "2026-12-01"
+          "titleEn": "Amazon Same-Day fresh grocery delivery now reaches 3,000+ cities and towns, adds new shopping and delivery features",
+          "titleZh": "Amazon Same-Day fresh grocery delivery now reaches 3,000+ cities and towns, adds new shopping and delivery features",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-same-day-grocery-delivery-expansion?utm_source=rss",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
-          "titleZh": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
-          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip?utm_source=rss",
-          "date": "2026-12-01"
+          "titleEn": "How to get a behind-the-scenes look at your favorite Kindle books",
+          "titleZh": "How to get a behind-the-scenes look at your favorite Kindle books",
+          "url": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes?utm_source=rss",
+          "date": "2026-12-07"
         }
       ],
       "hotSearchPills": [
@@ -934,22 +934,22 @@
       "labelZh": "WhatsApp",
       "items": [
         {
-          "titleEn": "New Ways to Find, Start, and Join Communities on Threads",
-          "titleZh": "New Ways to Find, Start, and Join Communities on Threads",
-          "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
-          "date": "2026-12-01"
+          "titleEn": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+          "titleZh": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+          "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
-          "titleZh": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
-          "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
-          "date": "2026-11-30"
+          "titleEn": "Introducing Scam Alert on WhatsApp",
+          "titleZh": "Introducing Scam Alert on WhatsApp",
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "date": "2026-12-08"
         },
         {
-          "titleEn": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
-          "titleZh": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
-          "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
-          "date": "2026-11-27"
+          "titleEn": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+          "titleZh": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "date": "2026-12-04"
         }
       ],
       "hotSearchPills": [

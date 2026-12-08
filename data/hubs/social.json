@@ -8,7 +8,7 @@
   "descZh": "常见于全球月活榜单前列的十个社交平台；中段为各站官方的热门内容、排行或创作者相关入口（非第三方新闻聚合）。",
   "h1En": "Global social platforms (MAU leaders)",
   "h1Zh": "全球社交平台前十（月活口径）",
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "editorialHtmlEn": "<p>Ordering follows Data.ai / We Are Social style global social-app rankings — not endorsement of any product policy.</p><p>MAU figures trail press cycles by months; national-only messengers and tiny niche networks are skipped so this row stays readable. Hot mix below is RSS-fed — titles often stay English at the source.</p><p>Last reviewed: <strong>2026-05-19</strong>. Adult-only or unmoderated communities are excluded from the top row by default.</p><p>Hot mix shows official blog headlines, not a scrape of user timelines.</p>",
   "editorialHtmlZh": "<p>顺序参考 Data.ai、We Are Social 等「全球社交应用月活」常见前十；不代表对任一产品政策的背书。</p><p>月活统计往往滞后数月；纯国内闭环或体量过小的网络一般不塞进前十行，以免列表噪声过大。下方 Hot mix 为 RSS 自动合并，标题常保留来源站英文。</p><p>最近核对：<strong>2026-05-19</strong>。成人向或缺乏公开治理信息的社区默认不进入前十行。</p><p>Hot mix 只收各站官方博客标题，不抓用户时间线。</p>",
   "rankTitleEn": "Global top 10 (social)",
@@ -24,6 +24,150 @@
   "hotMixLeadEn": "Auto-merged from public RSS when you run npm run fetch-hub-news (about.fb.com, Google’s YouTube blog, Meta engineering posts matching Instagram/Reels/Threads, TechCrunch social tags, LinkedIn headlines via TechCrunch). Titles are usually English.",
   "hotMixLeadZh": "运行 npm run fetch-hub-news 时从公开 RSS 合并写入：Meta / Facebook 新闻室、Google 博客 YouTube 线、工程博客（筛 Instagram / Reels / Threads）、TechCrunch 社交标签、领英相关报道等。标题多为英文原文。",
   "hotMixItems": [
+    {
+      "titleEn": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+      "titleZh": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+      "url": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
+      "date": "2026-12-08",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/CFO-INdia-cover-photo-2.png?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/CFO-INdia-cover-photo-2.png?fit=890%2C501"
+    },
+    {
+      "titleEn": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+      "titleZh": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+      "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+      "date": "2026-12-08",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-6.03.59-PM.png?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-6.03.59-PM.png?fit=890%2C501"
+    },
+    {
+      "titleEn": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+      "titleZh": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+      "url": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
+      "date": "2026-12-08",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Thumbnail-1.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Thumbnail-1.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Introducing Scam Alert on WhatsApp",
+      "titleZh": "Introducing Scam Alert on WhatsApp",
+      "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+      "date": "2026-12-08",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert_Thumbnail.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Meta Is Contributing Velox to the Linux Foundation",
+      "titleZh": "Meta Is Contributing Velox to the Linux Foundation",
+      "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+      "date": "2026-12-07",
+      "source": "Meta Engineering",
+      "image": "",
+      "imageSource": ""
+    },
+    {
+      "titleEn": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "titleZh": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "date": "2026-12-07",
+      "source": "Meta Engineering",
+      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents-figure-1.png",
+      "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents-figure-1.png"
+    },
+    {
+      "titleEn": "Learn How to Make Your Posts Go Further on Threads",
+      "titleZh": "Learn How to Make Your Posts Go Further on Threads",
+      "url": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/",
+      "date": "2026-12-07",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Threads-Ranking_Thumbnail.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Threads-Ranking_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "titleZh": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "date": "2026-12-07",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?fit=819%2C1024",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?fit=819%2C1024"
+    },
+    {
+      "titleEn": "One-year update on Meta’s compliance with Australia’s social media ban",
+      "titleZh": "One-year update on Meta’s compliance with Australia’s social media ban",
+      "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+      "date": "2026-12-07",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2024/01/DM-Teen-Default_Parent-Controls-Bundle_Thumbnail.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2024/01/DM-Teen-Default_Parent-Controls-Bundle_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "titleZh": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "date": "2026-12-05",
+      "source": "TechCrunch",
+      "image": "",
+      "imageSource": ""
+    },
+    {
+      "titleEn": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "titleZh": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "date": "2026-12-04",
+      "source": "Meta Engineering",
+      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling-Figure-1.png",
+      "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling-Figure-1.png"
+    },
+    {
+      "titleEn": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+      "titleZh": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+      "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+      "date": "2026-12-04",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration_Thumbnail.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+      "titleZh": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+      "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+      "date": "2026-12-04",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2022/02/Phone-user.jpg?fit=960%2C540",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2022/02/Phone-user.jpg?fit=960%2C540"
+    },
+    {
+      "titleEn": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
+      "titleZh": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
+      "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/",
+      "date": "2026-12-03",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/New-updates-to-Messenger-Kids_Thumbnail.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/New-updates-to-Messenger-Kids_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Stay ahead of culture with YouTube Insights.",
+      "titleZh": "Stay ahead of culture with YouTube Insights.",
+      "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+      "date": "2026-12-03",
+      "source": "YouTube",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp",
+      "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp"
+    },
+    {
+      "titleEn": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "titleZh": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "image": "",
+      "imageSource": ""
+    },
     {
       "titleEn": "Look back at your year with YouTube Recap",
       "titleZh": "Look back at your year with YouTube Recap",
@@ -43,15 +187,6 @@
       "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp"
     },
     {
-      "titleEn": "New Ways to Find, Start, and Join Communities on Threads",
-      "titleZh": "New Ways to Find, Start, and Join Communities on Threads",
-      "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
-      "date": "2026-12-01",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/Threads-is-Built-For-Communities_Thumbnail.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Threads-is-Built-For-Communities_Thumbnail.jpg?fit=890%2C501"
-    },
-    {
       "titleEn": "YouTube launches year-end recaps for videos and music",
       "titleZh": "YouTube launches year-end recaps for videos and music",
       "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
@@ -59,24 +194,6 @@
       "source": "TechCrunch",
       "image": "",
       "imageSource": ""
-    },
-    {
-      "titleEn": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
-      "titleZh": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
-      "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
-      "date": "2026-11-30",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-17.52.58.jpeg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-17.52.58.jpeg?fit=890%2C501"
-    },
-    {
-      "titleEn": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
-      "titleZh": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
-      "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
-      "date": "2026-11-27",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/11/Horizontal-Video.png?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/Horizontal-Video.png?fit=890%2C501"
     },
     {
       "titleEn": "Meta brings its Muse AI assistant directly into Instagram DMs",
@@ -88,60 +205,6 @@
       "imageSource": ""
     },
     {
-      "titleEn": "Introducing Muse in the UK: A Personal AI Agent You Control",
-      "titleZh": "Introducing Muse in the UK: A Personal AI Agent You Control",
-      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
-      "date": "2026-11-24",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/11/England_v2a_4x3.png?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/England_v2a_4x3.png?fit=890%2C501"
-    },
-    {
-      "titleEn": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
-      "titleZh": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
-      "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
-      "date": "2026-11-24",
-      "source": "Facebook / Meta",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
-      "titleZh": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
-      "url": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
-      "date": "2026-11-23",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2027/11/Researchers-Are-Using-Metas-Open-Weight-AI-Models-to-Transform-Medicine_Thumbnail-1.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2027/11/Researchers-Are-Using-Metas-Open-Weight-AI-Models-to-Transform-Medicine_Thumbnail-1.jpg?fit=890%2C501"
-    },
-    {
-      "titleEn": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
-      "titleZh": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
-      "url": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/",
-      "date": "2026-11-20",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/11/Highlights-From-the-Open-Source-AI-For-Science-Summit_Thumbnail.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/Highlights-From-the-Open-Source-AI-For-Science-Summit_Thumbnail.jpg?fit=890%2C501"
-    },
-    {
-      "titleEn": "Meta premieres India’s First Government-Led Microdrama Series on Scams Awareness",
-      "titleZh": "Meta premieres India’s First Government-Led Microdrama Series on Scams Awareness",
-      "url": "https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/",
-      "date": "2026-11-19",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/11/ScamSeBacho-Nov-2026.jpeg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/ScamSeBacho-Nov-2026.jpeg?fit=890%2C501"
-    },
-    {
-      "titleEn": "Forum, a Dedicated App for Facebook Groups, Is Now Available in Indonesia",
-      "titleZh": "Forum, a Dedicated App for Facebook Groups, Is Now Available in Indonesia",
-      "url": "https://about.fb.com/news/2026/11/forum-a-dedicated-app-for-facebook-groups-is-now-available-in-indonesia/",
-      "date": "2026-11-19",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/11/Forum-ID-holding-image.png?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/Forum-ID-holding-image.png?fit=890%2C501"
-    },
-    {
       "titleEn": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
       "titleZh": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
       "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
@@ -151,15 +214,6 @@
       "imageSource": ""
     },
     {
-      "titleEn": "Our Approach to Updating Our Commercial Terms of Service",
-      "titleZh": "Our Approach to Updating Our Commercial Terms of Service",
-      "url": "https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service/",
-      "date": "2026-11-18",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/09/Meta_Thumbnail.jpg?fit=960%2C720",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/09/Meta_Thumbnail.jpg?fit=960%2C720"
-    },
-    {
       "titleEn": "Win the holiday shopping season with November’s Demand Gen Drop.",
       "titleZh": "Win the holiday shopping season with November’s Demand Gen Drop.",
       "url": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
@@ -167,60 +221,6 @@
       "source": "YouTube",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_November_2026.max-600x600.format-webp.webp",
       "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_November_2026.max-600x600.format-webp.webp"
-    },
-    {
-      "titleEn": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-      "titleZh": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-      "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
-      "date": "2026-11-18",
-      "source": "Meta Engineering",
-      "image": "https://engineering.fb.com/wp-content/uploads/2026/11/Meta-Scaling-Techniques-image-2-3.png",
-      "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/11/Meta-Scaling-Techniques-image-2-3.png"
-    },
-    {
-      "titleEn": "Meta launches Direct, a stand-alone messaging app for Instagram",
-      "titleZh": "Meta launches Direct, a stand-alone messaging app for Instagram",
-      "url": "https://techcrunch.com/2026/11/17/meta-launches-direct-a-standalone-messaging-app-for-instagram/",
-      "date": "2026-11-17",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Instagram’s new tool for creators targets unauthorized reposts and AI-modified videos",
-      "titleZh": "Instagram’s new tool for creators targets unauthorized reposts and AI-modified videos",
-      "url": "https://techcrunch.com/2026/11/17/instagrams-new-tool-for-creators-targets-unauthorized-reposts-and-ai-modified-videos/",
-      "date": "2026-11-17",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Instagram now lets creators add Amazon affiliate links in reels and feed posts",
-      "titleZh": "Instagram now lets creators add Amazon affiliate links in reels and feed posts",
-      "url": "https://techcrunch.com/2026/11/16/instagram-now-lets-creators-add-amazon-affiliate-links-in-reels-and-feed-posts/",
-      "date": "2026-11-16",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
-      "titleZh": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
-      "url": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/",
-      "date": "2026-11-10",
-      "source": "Meta Engineering",
-      "image": "https://engineering.fb.com/wp-content/uploads/2026/11/Your-algorithm-Figure-1.gif",
-      "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/11/Your-algorithm-Figure-1.gif"
-    },
-    {
-      "titleEn": "YouTube streaming data returns to Billboard charts, ending major disagreement",
-      "titleZh": "YouTube streaming data returns to Billboard charts, ending major disagreement",
-      "url": "https://techcrunch.com/2026/11/09/youtube-streaming-data-returns-to-billboard-charts-ending-major-disagreement/",
-      "date": "2026-11-09",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
     }
   ],
   "moreTitleEn": "More social networks",
