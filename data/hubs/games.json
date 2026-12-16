@@ -8,7 +8,7 @@
   "descZh": "按 Newzoo 与行业营收常见梯队排序的十个商店与发行商，每站三条官方公告或博文外链。",
   "h1En": "Global storefront & publisher top 10",
   "h1Zh": "全球游戏平台前十（营收 / 装机口径）",
-  "updated": "2026-12-08",
+  "updated": "2026-12-16",
   "editorialHtmlEn": "<p>Steam and the three console families lead PC / living-room spend; Tencent-level mobile giants sit in “more” because their web hubs differ.</p><p>Last reviewed: <strong>2026-06-22</strong>. Piracy indexes, keygens, and unofficial ROM hosts are never listed.</p><p><strong>Who this page is for:</strong> readers who already follow a few storefront blogs but want a ranked top-10 plus three official links per vendor — not a discovery feed for unknown APK sites. Major client updates still show up in the per-row news slots when you run <code>npm run fetch-hub-news</code>; mobile-only MMO portals stay in “more” so the top ten stays comparable to Western revenue tables.</p><p><strong>Editorial cross-link:</strong> first game-original on this hub: <a href=\"/articles/steam-charts-bestsellers-most-played.html\">Reading Steam Charts</a>; character look-dev in <a href=\"/articles/game-girl-elena-sea-wind-reference.html\">Elena · Sea-Wind</a>, <a href=\"/articles/game-girl-elena-palette-ritual-notes.html\">palette & ritual UI</a>, and <a href=\"/articles/games-hub-generative-art-workflow.html\">Games hub × generative art workflow</a>.</p>",
   "editorialHtmlZh": "<p>PC 与客厅支出仍是 Steam 加御三家打头；腾讯系手游体量也很大，但主站形态不同，放在「更多」里。</p><p>最近核对：<strong>2026-06-22</strong>。盗版索引、破解与非官方 ROM 站点一律不收录。</p><p><strong>适合谁看：</strong>已经会逛几家商店官网，但需要对照营收梯队、并点到各厂三条官方链接的人；不把它当成 APK 发现站。大版本更新仍会出现在每行「最新动态」里；纯手游 MMO 门户放在「更多」，好让前十行仍能和常见欧美营收表对照。</p><p><strong>原创交叉链：</strong>游戏 Hub 原创轮播首篇 <a href=\"/articles/steam-charts-bestsellers-most-played.html\">Steam Charts 怎么读</a>；角色设定见 <a href=\"/articles/game-girl-elena-sea-wind-reference.html\">艾琳娜 · 海风之诗</a>、<a href=\"/articles/game-girl-elena-palette-ritual-notes.html\">配色与仪式 UI</a>，工作流 <a href=\"/articles/games-hub-generative-art-workflow.html\">游戏 Hub × 生成式角色美术</a>。</p>",
   "rankTitleEn": "Global top 10 (platforms)",
@@ -124,20 +124,20 @@
         {
           "titleEn": "Team Fortress 2 Update Released",
           "titleZh": "Team Fortress 2 Update Released",
-          "url": "https://store.steampowered.com/news/295560/",
-          "date": "2026-11-26"
+          "url": "https://store.steampowered.com/news/299505/",
+          "date": "2026-12-16"
         },
         {
           "titleEn": "Team Fortress 2 Update Released",
           "titleZh": "Team Fortress 2 Update Released",
-          "url": "https://store.steampowered.com/news/295555/",
-          "date": "2026-11-26"
+          "url": "https://store.steampowered.com/news/298873/",
+          "date": "2026-12-11"
         },
         {
           "titleEn": "Team Fortress 2 Update Released",
           "titleZh": "Team Fortress 2 Update Released",
-          "url": "https://store.steampowered.com/news/293917/",
-          "date": "2026-11-23"
+          "url": "https://store.steampowered.com/news/298588/",
+          "date": "2026-12-10"
         }
       ]
     },
@@ -147,22 +147,22 @@
       "labelZh": "PlayStation",
       "items": [
         {
-          "titleEn": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
-          "titleZh": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
-          "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
-          "date": "2026-12-08"
+          "titleEn": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
+          "titleZh": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
+          "url": "https://blog.playstation.com/2026/12/15/20261216-sale/",
+          "date": "2026-12-16"
         },
         {
-          "titleEn": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
-          "titleZh": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
-          "url": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
-          "date": "2026-12-08"
+          "titleEn": "Seasons greetings 2026 from PlayStation Blog and friends",
+          "titleZh": "Seasons greetings 2026 from PlayStation Blog and friends",
+          "url": "https://blog.playstation.com/2026/12/15/seasons-greetings-2026-from-playstation-blog-and-friends/",
+          "date": "2026-12-15"
         },
         {
-          "titleEn": "Invasion of the Automatons in Helldivers 2’s Wings of Annihilation Major Update, out now",
-          "titleZh": "Invasion of the Automatons in Helldivers 2’s Wings of Annihilation Major Update, out now",
-          "url": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/",
-          "date": "2026-12-08"
+          "titleEn": "Cast n Chill brings laid-back fishing to PS5 on December 21",
+          "titleZh": "Cast n Chill brings laid-back fishing to PS5 on December 21",
+          "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -172,22 +172,22 @@
       "labelZh": "Xbox",
       "items": [
         {
-          "titleEn": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
-          "titleZh": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
-          "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
-          "date": "2026-12-08"
+          "titleEn": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+          "titleZh": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+          "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
+          "date": "2026-12-15"
         },
         {
-          "titleEn": "Long Live the Divers! Dune Comes to Helldivers 2",
-          "titleZh": "Long Live the Divers! Dune Comes to Helldivers 2",
-          "url": "https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond/",
-          "date": "2026-12-08"
+          "titleEn": "Introducing Trivia For You: New Trivia Every Day, Endless Topics to Explore",
+          "titleZh": "Introducing Trivia For You: New Trivia Every Day, Endless Topics to Explore",
+          "url": "https://news.xbox.com/en-us/2026/12/15/trivia-for-you-daily-game-pc/",
+          "date": "2026-12-15"
         },
         {
-          "titleEn": "How Tiny Bookshop’s New Expansion Hides a Mystery in the Artist Quarter",
-          "titleZh": "How Tiny Bookshop’s New Expansion Hides a Mystery in the Artist Quarter",
-          "url": "https://news.xbox.com/en-us/2026/12/07/how-tiny-bookshops-new-expansion-hides-a-mystery/",
-          "date": "2026-12-07"
+          "titleEn": "How to Ensure a Fun, Safe and Welcoming Gaming Experience for Your Kids on XBOX This Holiday Season",
+          "titleZh": "How to Ensure a Fun, Safe and Welcoming Gaming Experience for Your Kids on XBOX This Holiday Season",
+          "url": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -222,22 +222,22 @@
       "labelZh": "Epic",
       "items": [
         {
-          "titleEn": "UEFN for Unreal Engine developers: your UE skills, a whole new audience",
-          "titleZh": "UEFN for Unreal Engine developers: your UE skills, a whole new audience",
-          "url": "https://www.unrealengine.com/news/uefn-for-unreal-engine-developers-your-ue-skills-a-whole-new-audience",
-          "date": "2026-12-03"
+          "titleEn": "Learn face rigging in Unreal Engine with the Face Rig Workshop",
+          "titleZh": "Learn face rigging in Unreal Engine with the Face Rig Workshop",
+          "url": "https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop",
+          "date": "2026-12-15"
         },
         {
-          "titleEn": "November Epic learning content: AI workflows, stylized MetaHumans, Mover, and more",
-          "titleZh": "November Epic learning content: AI workflows, stylized MetaHumans, Mover, and more",
-          "url": "https://www.unrealengine.com/learning/november-epic-learning-content-ai-workflows-stylized-metahumans-mover-and-more",
-          "date": "2026-11-30"
+          "titleEn": "MetaHuman 5.9 Released!",
+          "titleZh": "MetaHuman 5.9 Released!",
+          "url": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+          "date": "2026-12-10"
         },
         {
-          "titleEn": "Over 25 Unreal Engine games nominated at The Game Awards 2026",
-          "titleZh": "Over 25 Unreal Engine games nominated at The Game Awards 2026",
-          "url": "https://www.unrealengine.com/news/over-25-unreal-engine-games-nominated-at-the-game-awards-2026",
-          "date": "2026-11-23"
+          "titleEn": "Unreal Engine 5.9 Released",
+          "titleZh": "Unreal Engine 5.9 Released",
+          "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274",
+          "date": "2026-12-10"
         }
       ]
     },

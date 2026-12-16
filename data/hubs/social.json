@@ -8,7 +8,7 @@
   "descZh": "常见于全球月活榜单前列的十个社交平台；中段为各站官方的热门内容、排行或创作者相关入口（非第三方新闻聚合）。",
   "h1En": "Global social platforms (MAU leaders)",
   "h1Zh": "全球社交平台前十（月活口径）",
-  "updated": "2026-12-08",
+  "updated": "2026-12-16",
   "editorialHtmlEn": "<p>Ordering follows Data.ai / We Are Social style global social-app rankings — not endorsement of any product policy.</p><p>MAU figures trail press cycles by months; national-only messengers and tiny niche networks are skipped so this row stays readable. Hot mix below is RSS-fed — titles often stay English at the source.</p><p>Last reviewed: <strong>2026-05-19</strong>. Adult-only or unmoderated communities are excluded from the top row by default.</p><p>Hot mix shows official blog headlines, not a scrape of user timelines.</p>",
   "editorialHtmlZh": "<p>顺序参考 Data.ai、We Are Social 等「全球社交应用月活」常见前十；不代表对任一产品政策的背书。</p><p>月活统计往往滞后数月；纯国内闭环或体量过小的网络一般不塞进前十行，以免列表噪声过大。下方 Hot mix 为 RSS 自动合并，标题常保留来源站英文。</p><p>最近核对：<strong>2026-05-19</strong>。成人向或缺乏公开治理信息的社区默认不进入前十行。</p><p>Hot mix 只收各站官方博客标题，不抓用户时间线。</p>",
   "rankTitleEn": "Global top 10 (social)",
@@ -24,6 +24,114 @@
   "hotMixLeadEn": "Auto-merged from public RSS when you run npm run fetch-hub-news (about.fb.com, Google’s YouTube blog, Meta engineering posts matching Instagram/Reels/Threads, TechCrunch social tags, LinkedIn headlines via TechCrunch). Titles are usually English.",
   "hotMixLeadZh": "运行 npm run fetch-hub-news 时从公开 RSS 合并写入：Meta / Facebook 新闻室、Google 博客 YouTube 线、工程博客（筛 Instagram / Reels / Threads）、TechCrunch 社交标签、领英相关报道等。标题多为英文原文。",
   "hotMixItems": [
+    {
+      "titleEn": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
+      "titleZh": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
+      "url": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/",
+      "date": "2026-12-15",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Scam-Se-Bacho_Adad-Sami_header-image.png?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Scam-Se-Bacho_Adad-Sami_header-image.png?fit=890%2C501"
+    },
+    {
+      "titleEn": "Disney+ will soon include TikTok videos from fans and creators",
+      "titleZh": "Disney+ will soon include TikTok videos from fans and creators",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "date": "2026-12-14",
+      "source": "TechCrunch",
+      "image": "",
+      "imageSource": ""
+    },
+    {
+      "titleEn": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "titleZh": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "date": "2026-12-14",
+      "source": "Meta Engineering",
+      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Batch-to-Streaming-figure-1.png",
+      "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Batch-to-Streaming-figure-1.png"
+    },
+    {
+      "titleEn": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "titleZh": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "image": "",
+      "imageSource": ""
+    },
+    {
+      "titleEn": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "titleZh": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+      "date": "2026-12-10",
+      "source": "Meta Engineering",
+      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/OHTTP-at-Meta-image1-e1796837384569.jpg",
+      "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/12/OHTTP-at-Meta-image1-e1796837384569.jpg"
+    },
+    {
+      "titleEn": "UCP checkout expands across Google and more platforms",
+      "titleZh": "UCP checkout expands across Google and more platforms",
+      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+      "date": "2026-12-10",
+      "source": "YouTube",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp",
+      "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp"
+    },
+    {
+      "titleEn": "Spark new demand in 2027 with December’s Demand Gen Drop.",
+      "titleZh": "Spark new demand in 2027 with December’s Demand Gen Drop.",
+      "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+      "date": "2026-12-10",
+      "source": "YouTube",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp",
+      "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp"
+    },
+    {
+      "titleEn": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "titleZh": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "image": "",
+      "imageSource": ""
+    },
+    {
+      "titleEn": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "titleZh": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+      "date": "2026-12-10",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+      "titleZh": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+      "url": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+      "date": "2026-12-10",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/3_4-poster.jpeg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/3_4-poster.jpeg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
+      "titleZh": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
+      "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+      "date": "2026-12-09",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/201126-IG004-ReelTalk-ANDERSEN-0024-1.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/201126-IG004-ReelTalk-ANDERSEN-0024-1.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Helping Older Adults Stay Safe From Scams",
+      "titleZh": "Helping Older Adults Stay Safe From Scams",
+      "url": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/",
+      "date": "2026-12-09",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/ASA-Scams_Thumbnail-1.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/ASA-Scams_Thumbnail-1.jpg?fit=890%2C501"
+    },
     {
       "titleEn": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
       "titleZh": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
@@ -88,24 +196,6 @@
       "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Threads-Ranking_Thumbnail.jpg?fit=890%2C501"
     },
     {
-      "titleEn": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "titleZh": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "date": "2026-12-07",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?fit=819%2C1024",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?fit=819%2C1024"
-    },
-    {
-      "titleEn": "One-year update on Meta’s compliance with Australia’s social media ban",
-      "titleZh": "One-year update on Meta’s compliance with Australia’s social media ban",
-      "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
-      "date": "2026-12-07",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2024/01/DM-Teen-Default_Parent-Controls-Bundle_Thumbnail.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2024/01/DM-Teen-Default_Parent-Controls-Bundle_Thumbnail.jpg?fit=890%2C501"
-    },
-    {
       "titleEn": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "titleZh": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -124,33 +214,6 @@
       "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling-Figure-1.png"
     },
     {
-      "titleEn": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
-      "titleZh": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
-      "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
-      "date": "2026-12-04",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/Meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration_Thumbnail.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration_Thumbnail.jpg?fit=890%2C501"
-    },
-    {
-      "titleEn": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
-      "titleZh": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
-      "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
-      "date": "2026-12-04",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2022/02/Phone-user.jpg?fit=960%2C540",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2022/02/Phone-user.jpg?fit=960%2C540"
-    },
-    {
-      "titleEn": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
-      "titleZh": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
-      "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/",
-      "date": "2026-12-03",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/New-updates-to-Messenger-Kids_Thumbnail.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/New-updates-to-Messenger-Kids_Thumbnail.jpg?fit=890%2C501"
-    },
-    {
       "titleEn": "Stay ahead of culture with YouTube Insights.",
       "titleZh": "Stay ahead of culture with YouTube Insights.",
       "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
@@ -158,69 +221,6 @@
       "source": "YouTube",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp",
       "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp"
-    },
-    {
-      "titleEn": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "titleZh": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "date": "2026-12-02",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Look back at your year with YouTube Recap",
-      "titleZh": "Look back at your year with YouTube Recap",
-      "url": "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/",
-      "date": "2026-12-01",
-      "source": "YouTube",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp",
-      "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp"
-    },
-    {
-      "titleEn": "YouTube’s 2026 end-of-year lists are here",
-      "titleZh": "YouTube’s 2026 end-of-year lists are here",
-      "url": "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/",
-      "date": "2026-12-01",
-      "source": "YouTube",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp",
-      "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp"
-    },
-    {
-      "titleEn": "YouTube launches year-end recaps for videos and music",
-      "titleZh": "YouTube launches year-end recaps for videos and music",
-      "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
-      "date": "2026-12-01",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "titleZh": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "date": "2026-11-24",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
-      "titleZh": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
-      "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
-      "date": "2026-11-18",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Win the holiday shopping season with November’s Demand Gen Drop.",
-      "titleZh": "Win the holiday shopping season with November’s Demand Gen Drop.",
-      "url": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
-      "date": "2026-11-18",
-      "source": "YouTube",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_November_2026.max-600x600.format-webp.webp",
-      "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_November_2026.max-600x600.format-webp.webp"
     }
   ],
   "moreTitleEn": "More social networks",
