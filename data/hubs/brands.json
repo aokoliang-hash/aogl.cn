@@ -8,7 +8,7 @@
   "descZh": "参考 Interbrand「全球最佳品牌」价值榜常见前十，每牌三条官网新闻稿或博文外链。",
   "h1En": "Interbrand top 10 (global brand value)",
   "h1Zh": "全球品牌价值前十（Interbrand 口径）",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "editorialHtmlEn": "<p>Ten names usually clustered at the top of Interbrand’s “Best Global Brands” value ranking; order tweaks when they republish the annual table.</p><p>Valuation moves with equity markets and product cycles. This page is a <strong>bookmark rail</strong> — not investment research and not a recommendation to buy, hold, or sell any security.</p><p>Last reviewed: <strong>2026-05-19</strong>. I do not rank brands by ad spend or sponsorship; links point to corporate homepages or newsrooms only.</p><p>Press PDFs and campaign microsites are not mirrored here — only the three outbound story links per row that I actually read.</p>",
   "editorialHtmlZh": "<p>十个名字大致对应 Interbrand《全球最佳品牌》年度价值榜里常见的前排；他们发新榜后再微调顺序。</p><p>品牌价值随市场与业务周期波动。本页只是<strong>外链书签条</strong>，不构成投资建议，亦不代表买入、持有或卖出任何证券。</p><p>最近核对：<strong>2026-05-19</strong>。不按广告或赞助排序；链接仅指向企业官网或新闻稿入口。</p><p>新闻稿 PDF 与 campaign 微站不在本站转载，每行三条外链是我自己会点进去看的稿件入口。</p>",
   "rankTitleEn": "Global top 10 (brand value)",
@@ -116,22 +116,22 @@
       "labelZh": "苹果",
       "items": [
         {
-          "titleEn": "Apple Music introduces Selfie Sing",
-          "titleZh": "Apple Music introduces Selfie Sing",
-          "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-          "date": "2026-12-15"
+          "titleEn": "Watch the 2026 MLS Cup live on Apple TV",
+          "titleZh": "Watch the 2026 MLS Cup live on Apple TV",
+          "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+          "date": "2026-12-17"
         },
         {
-          "titleEn": "Apple begins Mac mini final assembly in Houston",
-          "titleZh": "Apple begins Mac mini final assembly in Houston",
-          "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-          "date": "2026-12-15"
+          "titleEn": "Micron and Apple expand partnership with American-made memory",
+          "titleZh": "Micron and Apple expand partnership with American-made memory",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "date": "2026-12-16"
         },
         {
-          "titleEn": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-          "titleZh": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-          "date": "2026-12-14"
+          "titleEn": "Apple Home Collection available starting today",
+          "titleZh": "Apple Home Collection available starting today",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+          "date": "2026-12-16"
         }
       ]
     },
@@ -166,22 +166,22 @@
       "labelZh": "亚马逊",
       "items": [
         {
-          "titleEn": "New York City and the Delivery Protection Act",
-          "titleZh": "New York City and the Delivery Protection Act",
-          "url": "https://www.aboutamazon.com/news/policy-news-views/nyc-delivery-protection-act-amazon?utm_source=rss",
-          "date": "2026-12-15"
+          "titleEn": "Amazon’s response to NLRB complaint that Teamsters unlawfully blocked and endangered workers at Amazon facilities",
+          "titleZh": "Amazon’s response to NLRB complaint that Teamsters unlawfully blocked and endangered workers at Amazon facilities",
+          "url": "https://www.aboutamazon.com/news/workplace/nlrb-complaint-teamsters-blocking-amazon-facilities?utm_source=rss",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
-          "titleZh": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
-          "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
-          "date": "2026-12-15"
+          "titleEn": "How Prime Video and Amazon MGM Studios use AI, from what you watch to how it's made",
+          "titleZh": "How Prime Video and Amazon MGM Studios use AI, from what you watch to how it's made",
+          "url": "https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai?utm_source=rss",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Amazon Now 30-minute delivery expands to more than 300 cities and towns, reaching millions more customers just in time for the holidays",
-          "titleZh": "Amazon Now 30-minute delivery expands to more than 300 cities and towns, reaching millions more customers just in time for the holidays",
-          "url": "https://www.aboutamazon.com/news/retail/amazon-now-expansion-300-cities-30-minute-delivery?utm_source=rss",
-          "date": "2026-12-15"
+          "titleEn": "Amazon and Instinct partner to make agentic shopping easier",
+          "titleZh": "Amazon and Instinct partner to make agentic shopping easier",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping?utm_source=rss",
+          "date": "2026-12-21"
         }
       ]
     },
@@ -191,22 +191,22 @@
       "labelZh": "谷歌",
       "items": [
         {
-          "titleEn": "A more helpful creative agent in Google Flow",
-          "titleZh": "A more helpful creative agent in Google Flow",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-          "date": "2026-12-15"
+          "titleEn": "70 of our most helpful tips and prompts of 2026",
+          "titleZh": "70 of our most helpful tips and prompts of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "How Gemini 4 is helping scientists accelerate their research",
-          "titleZh": "How Gemini 4 is helping scientists accelerate their research",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-          "date": "2026-12-15"
+          "titleEn": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "titleZh": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "date": "2026-12-18"
         },
         {
-          "titleEn": "How scientists really use AI, according to new data",
-          "titleZh": "How scientists really use AI, according to new data",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-          "date": "2026-12-15"
+          "titleEn": "Introducing EmbeddingGemma for Biomedicine",
+          "titleZh": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "date": "2026-12-17"
         }
       ]
     },
@@ -216,22 +216,22 @@
       "labelZh": "三星",
       "items": [
         {
-          "titleEn": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
-          "titleZh": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
-          "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",
-          "date": "2026-12-16"
+          "titleEn": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+          "titleZh": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+          "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+          "date": "2026-12-22"
         },
         {
-          "titleEn": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
-          "titleZh": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
-          "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets",
-          "date": "2026-12-16"
+          "titleEn": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
+          "titleZh": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
+          "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
+          "date": "2026-12-22"
         },
         {
-          "titleEn": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
-          "titleZh": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
-          "url": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
-          "date": "2026-12-15"
+          "titleEn": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
+          "titleZh": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
+          "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory",
+          "date": "2026-12-22"
         }
       ]
     },
@@ -341,22 +341,22 @@
       "labelZh": "迪士尼",
       "items": [
         {
-          "titleEn": "Fans Streamed More Than 1 Billion Hours of Marvel Films as ‘Avengers: Doomsday’ Approaches",
-          "titleZh": "Fans Streamed More Than 1 Billion Hours of Marvel Films as ‘Avengers: Doomsday’ Approaches",
-          "url": "https://thewaltdisneycompany.com/news/marvel-films-streaming/",
-          "date": "2026-12-15"
+          "titleEn": "The Real-World Impact Behind ‘Avengers: Doomsday’",
+          "titleZh": "The Real-World Impact Behind ‘Avengers: Doomsday’",
+          "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-impact/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "TikTok on Disney+ Launches With Creator Content Inspired by Marvel Studios’ ‘Avengers: Doomsday’",
-          "titleZh": "TikTok on Disney+ Launches With Creator Content Inspired by Marvel Studios’ ‘Avengers: Doomsday’",
-          "url": "https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/",
-          "date": "2026-12-14"
+          "titleEn": "From ‘Home Alone’ to ‘Die Hard’: The Holiday Movies Fans Are Streaming on Disney+ and Hulu",
+          "titleZh": "From ‘Home Alone’ to ‘Die Hard’: The Holiday Movies Fans Are Streaming on Disney+ and Hulu",
+          "url": "https://thewaltdisneycompany.com/news/holiday-movies-streaming/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Disney Games Debuts New Trailers for ‘KINGDOM HEARTS IV,’ ‘Star Wars,’ and More at The Game Awards 2026",
-          "titleZh": "Disney Games Debuts New Trailers for ‘KINGDOM HEARTS IV,’ ‘Star Wars,’ and More at The Game Awards 2026",
-          "url": "https://thewaltdisneycompany.com/news/game-awards-kingdom-hearts-star-wars/",
-          "date": "2026-12-11"
+          "titleEn": "‘Avengers: Doomsday’ Sets All-Time Domestic Opening Record, Second-Biggest Global Debut Ever",
+          "titleZh": "‘Avengers: Doomsday’ Sets All-Time Domestic Opening Record, Second-Biggest Global Debut Ever",
+          "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/",
+          "date": "2026-12-20"
         }
       ]
     }

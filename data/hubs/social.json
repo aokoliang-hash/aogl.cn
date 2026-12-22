@@ -8,7 +8,7 @@
   "descZh": "常见于全球月活榜单前列的十个社交平台；中段为各站官方的热门内容、排行或创作者相关入口（非第三方新闻聚合）。",
   "h1En": "Global social platforms (MAU leaders)",
   "h1Zh": "全球社交平台前十（月活口径）",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "editorialHtmlEn": "<p>Ordering follows Data.ai / We Are Social style global social-app rankings — not endorsement of any product policy.</p><p>MAU figures trail press cycles by months; national-only messengers and tiny niche networks are skipped so this row stays readable. Hot mix below is RSS-fed — titles often stay English at the source.</p><p>Last reviewed: <strong>2026-05-19</strong>. Adult-only or unmoderated communities are excluded from the top row by default.</p><p>Hot mix shows official blog headlines, not a scrape of user timelines.</p>",
   "editorialHtmlZh": "<p>顺序参考 Data.ai、We Are Social 等「全球社交应用月活」常见前十；不代表对任一产品政策的背书。</p><p>月活统计往往滞后数月；纯国内闭环或体量过小的网络一般不塞进前十行，以免列表噪声过大。下方 Hot mix 为 RSS 自动合并，标题常保留来源站英文。</p><p>最近核对：<strong>2026-05-19</strong>。成人向或缺乏公开治理信息的社区默认不进入前十行。</p><p>Hot mix 只收各站官方博客标题，不抓用户时间线。</p>",
   "rankTitleEn": "Global top 10 (social)",
@@ -24,6 +24,96 @@
   "hotMixLeadEn": "Auto-merged from public RSS when you run npm run fetch-hub-news (about.fb.com, Google’s YouTube blog, Meta engineering posts matching Instagram/Reels/Threads, TechCrunch social tags, LinkedIn headlines via TechCrunch). Titles are usually English.",
   "hotMixLeadZh": "运行 npm run fetch-hub-news 时从公开 RSS 合并写入：Meta / Facebook 新闻室、Google 博客 YouTube 线、工程博客（筛 Instagram / Reels / Threads）、TechCrunch 社交标签、领英相关报道等。标题多为英文原文。",
   "hotMixItems": [
+    {
+      "titleEn": "Muse Network: Connect Your Muses and Get More Done Together",
+      "titleZh": "Muse Network: Connect Your Muses and Get More Done Together",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "date": "2026-12-21",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Thumbnail.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "titleZh": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "date": "2026-12-21",
+      "source": "Meta Engineering",
+      "image": "",
+      "imageSource": ""
+    },
+    {
+      "titleEn": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "titleZh": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "date": "2026-12-18",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/2027-EOY-Recap_Thumbnail.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/2027-EOY-Recap_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "titleZh": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "image": "",
+      "imageSource": ""
+    },
+    {
+      "titleEn": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "titleZh": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "image": "",
+      "imageSource": ""
+    },
+    {
+      "titleEn": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+      "titleZh": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+      "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "date": "2026-12-16",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Rolling-out-our-strongest-teen-protections-on-Instagram-and-Facebook_Thumbnail.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Rolling-out-our-strongest-teen-protections-on-Instagram-and-Facebook_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+      "titleZh": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+      "url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+      "date": "2026-12-16",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Disrupting-the-Connectivity-Behind-Myanmar-Based-Scam-Centers_Header.jpg?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Disrupting-the-Connectivity-Behind-Myanmar-Based-Scam-Centers_Header.jpg?fit=890%2C501"
+    },
+    {
+      "titleEn": "Tell Your Story With New Muse Image and Video Features",
+      "titleZh": "Tell Your Story With New Muse Image and Video Features",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "date": "2026-12-16",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Thumbnail.gif?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Thumbnail.gif?fit=890%2C501"
+    },
+    {
+      "titleEn": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "titleZh": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+      "date": "2026-12-16",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=890%2C501"
+    },
+    {
+      "titleEn": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "titleZh": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "date": "2026-12-16",
+      "source": "Facebook / Meta",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/India_Jolly_01_16x9b2.png?fit=890%2C501",
+      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/India_Jolly_01_16x9b2.png?fit=890%2C501"
+    },
     {
       "titleEn": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
       "titleZh": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
@@ -115,60 +205,6 @@
       "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/3_4-poster.jpeg?fit=890%2C501"
     },
     {
-      "titleEn": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
-      "titleZh": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
-      "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
-      "date": "2026-12-09",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/201126-IG004-ReelTalk-ANDERSEN-0024-1.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/201126-IG004-ReelTalk-ANDERSEN-0024-1.jpg?fit=890%2C501"
-    },
-    {
-      "titleEn": "Helping Older Adults Stay Safe From Scams",
-      "titleZh": "Helping Older Adults Stay Safe From Scams",
-      "url": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/",
-      "date": "2026-12-09",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/ASA-Scams_Thumbnail-1.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/ASA-Scams_Thumbnail-1.jpg?fit=890%2C501"
-    },
-    {
-      "titleEn": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
-      "titleZh": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
-      "url": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
-      "date": "2026-12-08",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/CFO-INdia-cover-photo-2.png?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/CFO-INdia-cover-photo-2.png?fit=890%2C501"
-    },
-    {
-      "titleEn": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-      "titleZh": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-      "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
-      "date": "2026-12-08",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-6.03.59-PM.png?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-6.03.59-PM.png?fit=890%2C501"
-    },
-    {
-      "titleEn": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
-      "titleZh": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
-      "url": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
-      "date": "2026-12-08",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Thumbnail-1.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Thumbnail-1.jpg?fit=890%2C501"
-    },
-    {
-      "titleEn": "Introducing Scam Alert on WhatsApp",
-      "titleZh": "Introducing Scam Alert on WhatsApp",
-      "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
-      "date": "2026-12-08",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert_Thumbnail.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert_Thumbnail.jpg?fit=890%2C501"
-    },
-    {
       "titleEn": "Meta Is Contributing Velox to the Linux Foundation",
       "titleZh": "Meta Is Contributing Velox to the Linux Foundation",
       "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
@@ -185,42 +221,6 @@
       "source": "Meta Engineering",
       "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents-figure-1.png",
       "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents-figure-1.png"
-    },
-    {
-      "titleEn": "Learn How to Make Your Posts Go Further on Threads",
-      "titleZh": "Learn How to Make Your Posts Go Further on Threads",
-      "url": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/",
-      "date": "2026-12-07",
-      "source": "Facebook / Meta",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/Threads-Ranking_Thumbnail.jpg?fit=890%2C501",
-      "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Threads-Ranking_Thumbnail.jpg?fit=890%2C501"
-    },
-    {
-      "titleEn": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "titleZh": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "date": "2026-12-05",
-      "source": "TechCrunch",
-      "image": "",
-      "imageSource": ""
-    },
-    {
-      "titleEn": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "titleZh": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
-      "date": "2026-12-04",
-      "source": "Meta Engineering",
-      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling-Figure-1.png",
-      "imageSource": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling-Figure-1.png"
-    },
-    {
-      "titleEn": "Stay ahead of culture with YouTube Insights.",
-      "titleZh": "Stay ahead of culture with YouTube Insights.",
-      "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
-      "date": "2026-12-03",
-      "source": "YouTube",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp",
-      "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp"
     }
   ],
   "moreTitleEn": "More social networks",

@@ -8,7 +8,7 @@
   "descZh": "常年出现在全球网站流量榜单前列的十个入口，每站三条官网或产品博文外链。",
   "h1En": "Where the world’s traffic piles up",
   "h1Zh": "全球流量前十站点",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "editorialHtmlEn": "<p>Order follows the usual Similarweb / Cloudflare Radar style “most visited” lists — not my private click log.</p><p>These tables lag reality (methodology and geography change); I realign when major annual reports ship, not minute-by-minute. The “more” block lists regional portals that rarely sit in a single global top-10 slice.</p><p>Last reviewed: <strong>2026-05-19</strong>. I drop a domain if it disappears from major public traffic tables for two reporting cycles or if the landing URL changes without a clear successor. No paid placement in the top ten.</p><p>I use this page to open a familiar homepage when a headline mentions “the portal wars” — not as an analytics dashboard. If you need live rankings, go to the vendors’ own reports.</p>",
   "editorialHtmlZh": "<p>顺序按 Similarweb、Cloudflare Radar 一类公开「全球访问量」榜单常见名次整理，不是我个人的点击统计。</p><p>公开榜单本身有滞后与口径差异（地区、桌面/移动权重等）；本站只在较大版本或明显梯队变化时顺手改顺序，不做实时排名承诺。下面「更多」收的是常出现在地区榜、但不易与单一全球前十直接对齐的门户入口。</p><p>最近核对：<strong>2026-05-19</strong>。若某域名连续两轮在主要公开流量表中缺席，或官网入口变更且无明确继任页，会从列表移除。前十不接受付费收录。</p><p>我自己用来在新闻提到「门户之争」时快速点开熟悉首页，不是流量分析后台；要看实时排名请去各机构自己的报告。</p>",
   "rankTitleEn": "Global top 10 (traffic)",
@@ -116,22 +116,22 @@
       "labelZh": "Google",
       "items": [
         {
-          "titleEn": "A more helpful creative agent in Google Flow",
-          "titleZh": "A more helpful creative agent in Google Flow",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-          "date": "2026-12-15"
+          "titleEn": "70 of our most helpful tips and prompts of 2026",
+          "titleZh": "70 of our most helpful tips and prompts of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "How Gemini 4 is helping scientists accelerate their research",
-          "titleZh": "How Gemini 4 is helping scientists accelerate their research",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-          "date": "2026-12-15"
+          "titleEn": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "titleZh": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "date": "2026-12-18"
         },
         {
-          "titleEn": "How scientists really use AI, according to new data",
-          "titleZh": "How scientists really use AI, according to new data",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-          "date": "2026-12-15"
+          "titleEn": "Introducing EmbeddingGemma for Biomedicine",
+          "titleZh": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "date": "2026-12-17"
         }
       ],
       "hotSearchPills": [
@@ -290,22 +290,22 @@
       "labelZh": "Facebook",
       "items": [
         {
-          "titleEn": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
-          "titleZh": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
-          "url": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/",
-          "date": "2026-12-15"
+          "titleEn": "Muse Network: Connect Your Muses and Get More Done Together",
+          "titleZh": "Muse Network: Connect Your Muses and Get More Done Together",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-          "titleZh": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-          "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
-          "date": "2026-12-10"
+          "titleEn": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "titleZh": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+          "date": "2026-12-18"
         },
         {
-          "titleEn": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
-          "titleZh": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
-          "url": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
-          "date": "2026-12-10"
+          "titleEn": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+          "titleZh": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+          "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+          "date": "2026-12-16"
         }
       ],
       "hotSearchPills": [
@@ -387,22 +387,22 @@
       "labelZh": "Instagram",
       "items": [
         {
+          "titleEn": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+          "titleZh": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+          "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+          "date": "2026-12-21"
+        },
+        {
+          "titleEn": "A Framework for Anonymizing Unstructured Data",
+          "titleZh": "A Framework for Anonymizing Unstructured Data",
+          "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+          "date": "2026-12-17"
+        },
+        {
           "titleEn": "Exploring AI-Assisted Privacy Vulnerability Discovery",
           "titleZh": "Exploring AI-Assisted Privacy Vulnerability Discovery",
           "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
           "date": "2026-12-14"
-        },
-        {
-          "titleEn": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
-          "titleZh": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
-          "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
-          "date": "2026-12-14"
-        },
-        {
-          "titleEn": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
-          "titleZh": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
-          "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
-          "date": "2026-12-10"
         }
       ],
       "hotSearchPills": [
@@ -566,22 +566,22 @@
       "labelZh": "维基百科",
       "items": [
         {
-          "titleEn": "Wikimedia Foundation Bulletin 2026 Issue 23",
-          "titleZh": "Wikimedia Foundation Bulletin 2026 Issue 23",
-          "url": "https://diff.wikimedia.org/2026/12/15/wikimedia-foundation-bulletin-2026-issue-23/",
-          "date": "2026-12-15"
+          "titleEn": "Meeting and Growing with Wikimedia Communities Across Indonesia",
+          "titleZh": "Meeting and Growing with Wikimedia Communities Across Indonesia",
+          "url": "https://diff.wikimedia.org/2026/12/22/meeting-and-growing-with-wikimedia-communities-across-indonesia/",
+          "date": "2026-12-22"
         },
         {
-          "titleEn": "Wikimedia Foundation welcomes two new Board Trustees",
-          "titleZh": "Wikimedia Foundation welcomes two new Board Trustees",
-          "url": "https://wikimediafoundation.org/news/2026/12/15/wikimedia-foundation-welcomes-two-new-board-trustees-2026/",
-          "date": "2026-12-15"
+          "titleEn": "Wiki Health Africa 2026 Review",
+          "titleZh": "Wiki Health Africa 2026 Review",
+          "url": "https://diff.wikimedia.org/2026/12/22/wiki-health-africa-2026-review/",
+          "date": "2026-12-22"
         },
         {
-          "titleEn": "Beyond Graphic Design: My Experience at WikiTechMA Mini-Hackathon 2026 in Agadir",
-          "titleZh": "Beyond Graphic Design: My Experience at WikiTechMA Mini-Hackathon 2026 in Agadir",
-          "url": "https://diff.wikimedia.org/2026/12/15/beyond-graphic-design-my-experience-at-wikitechma-mini-hackathon-2026-in-agadir/",
-          "date": "2026-12-15"
+          "titleEn": "How we celebrated 25 years of Wikipedia in Vietnam",
+          "titleZh": "How we celebrated 25 years of Wikipedia in Vietnam",
+          "url": "https://diff.wikimedia.org/2026/12/22/how-we-celebrated-25-years-of-wikipedia-in-vietnam/",
+          "date": "2026-12-22"
         }
       ],
       "hotSearchPills": [
@@ -750,22 +750,22 @@
       "labelZh": "亚马逊",
       "items": [
         {
-          "titleEn": "New York City and the Delivery Protection Act",
-          "titleZh": "New York City and the Delivery Protection Act",
-          "url": "https://www.aboutamazon.com/news/policy-news-views/nyc-delivery-protection-act-amazon?utm_source=rss",
-          "date": "2026-12-15"
+          "titleEn": "Amazon’s response to NLRB complaint that Teamsters unlawfully blocked and endangered workers at Amazon facilities",
+          "titleZh": "Amazon’s response to NLRB complaint that Teamsters unlawfully blocked and endangered workers at Amazon facilities",
+          "url": "https://www.aboutamazon.com/news/workplace/nlrb-complaint-teamsters-blocking-amazon-facilities?utm_source=rss",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
-          "titleZh": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
-          "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
-          "date": "2026-12-15"
+          "titleEn": "How Prime Video and Amazon MGM Studios use AI, from what you watch to how it's made",
+          "titleZh": "How Prime Video and Amazon MGM Studios use AI, from what you watch to how it's made",
+          "url": "https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai?utm_source=rss",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Amazon Now 30-minute delivery expands to more than 300 cities and towns, reaching millions more customers just in time for the holidays",
-          "titleZh": "Amazon Now 30-minute delivery expands to more than 300 cities and towns, reaching millions more customers just in time for the holidays",
-          "url": "https://www.aboutamazon.com/news/retail/amazon-now-expansion-300-cities-30-minute-delivery?utm_source=rss",
-          "date": "2026-12-15"
+          "titleEn": "Amazon and Instinct partner to make agentic shopping easier",
+          "titleZh": "Amazon and Instinct partner to make agentic shopping easier",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping?utm_source=rss",
+          "date": "2026-12-21"
         }
       ],
       "hotSearchPills": [
@@ -934,22 +934,22 @@
       "labelZh": "WhatsApp",
       "items": [
         {
-          "titleEn": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-          "titleZh": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-          "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
-          "date": "2026-12-08"
+          "titleEn": "Muse Network: Connect Your Muses and Get More Done Together",
+          "titleZh": "Muse Network: Connect Your Muses and Get More Done Together",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Introducing Scam Alert on WhatsApp",
-          "titleZh": "Introducing Scam Alert on WhatsApp",
-          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
-          "date": "2026-12-08"
+          "titleEn": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "titleZh": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+          "date": "2026-12-18"
         },
         {
-          "titleEn": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
-          "titleZh": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
-          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
-          "date": "2026-12-04"
+          "titleEn": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+          "titleZh": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+          "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+          "date": "2026-12-16"
         }
       ],
       "hotSearchPills": [

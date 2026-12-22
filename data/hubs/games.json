@@ -8,7 +8,7 @@
   "descZh": "按 Newzoo 与行业营收常见梯队排序的十个商店与发行商，每站三条官方公告或博文外链。",
   "h1En": "Global storefront & publisher top 10",
   "h1Zh": "全球游戏平台前十（营收 / 装机口径）",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "editorialHtmlEn": "<p>Steam and the three console families lead PC / living-room spend; Tencent-level mobile giants sit in “more” because their web hubs differ.</p><p>Last reviewed: <strong>2026-06-22</strong>. Piracy indexes, keygens, and unofficial ROM hosts are never listed.</p><p><strong>Who this page is for:</strong> readers who already follow a few storefront blogs but want a ranked top-10 plus three official links per vendor — not a discovery feed for unknown APK sites. Major client updates still show up in the per-row news slots when you run <code>npm run fetch-hub-news</code>; mobile-only MMO portals stay in “more” so the top ten stays comparable to Western revenue tables.</p><p><strong>Editorial cross-link:</strong> first game-original on this hub: <a href=\"/articles/steam-charts-bestsellers-most-played.html\">Reading Steam Charts</a>; character look-dev in <a href=\"/articles/game-girl-elena-sea-wind-reference.html\">Elena · Sea-Wind</a>, <a href=\"/articles/game-girl-elena-palette-ritual-notes.html\">palette & ritual UI</a>, and <a href=\"/articles/games-hub-generative-art-workflow.html\">Games hub × generative art workflow</a>.</p>",
   "editorialHtmlZh": "<p>PC 与客厅支出仍是 Steam 加御三家打头；腾讯系手游体量也很大，但主站形态不同，放在「更多」里。</p><p>最近核对：<strong>2026-06-22</strong>。盗版索引、破解与非官方 ROM 站点一律不收录。</p><p><strong>适合谁看：</strong>已经会逛几家商店官网，但需要对照营收梯队、并点到各厂三条官方链接的人；不把它当成 APK 发现站。大版本更新仍会出现在每行「最新动态」里；纯手游 MMO 门户放在「更多」，好让前十行仍能和常见欧美营收表对照。</p><p><strong>原创交叉链：</strong>游戏 Hub 原创轮播首篇 <a href=\"/articles/steam-charts-bestsellers-most-played.html\">Steam Charts 怎么读</a>；角色设定见 <a href=\"/articles/game-girl-elena-sea-wind-reference.html\">艾琳娜 · 海风之诗</a>、<a href=\"/articles/game-girl-elena-palette-ritual-notes.html\">配色与仪式 UI</a>，工作流 <a href=\"/articles/games-hub-generative-art-workflow.html\">游戏 Hub × 生成式角色美术</a>。</p>",
   "rankTitleEn": "Global top 10 (platforms)",
@@ -147,22 +147,22 @@
       "labelZh": "PlayStation",
       "items": [
         {
-          "titleEn": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
-          "titleZh": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
-          "url": "https://blog.playstation.com/2026/12/15/20261216-sale/",
-          "date": "2026-12-16"
+          "titleEn": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+          "titleZh": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+          "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Seasons greetings 2026 from PlayStation Blog and friends",
-          "titleZh": "Seasons greetings 2026 from PlayStation Blog and friends",
-          "url": "https://blog.playstation.com/2026/12/15/seasons-greetings-2026-from-playstation-blog-and-friends/",
-          "date": "2026-12-15"
+          "titleEn": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+          "titleZh": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+          "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Cast n Chill brings laid-back fishing to PS5 on December 21",
-          "titleZh": "Cast n Chill brings laid-back fishing to PS5 on December 21",
-          "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
-          "date": "2026-12-15"
+          "titleEn": "PlayStation Store’s Holiday Sale promotion starts December 21",
+          "titleZh": "PlayStation Store’s Holiday Sale promotion starts December 21",
+          "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
+          "date": "2026-12-21"
         }
       ]
     },
@@ -172,22 +172,22 @@
       "labelZh": "Xbox",
       "items": [
         {
-          "titleEn": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
-          "titleZh": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
-          "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
-          "date": "2026-12-15"
+          "titleEn": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
+          "titleZh": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
+          "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "Introducing Trivia For You: New Trivia Every Day, Endless Topics to Explore",
-          "titleZh": "Introducing Trivia For You: New Trivia Every Day, Endless Topics to Explore",
-          "url": "https://news.xbox.com/en-us/2026/12/15/trivia-for-you-daily-game-pc/",
-          "date": "2026-12-15"
+          "titleEn": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+          "titleZh": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+          "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
+          "date": "2026-12-21"
         },
         {
-          "titleEn": "How to Ensure a Fun, Safe and Welcoming Gaming Experience for Your Kids on XBOX This Holiday Season",
-          "titleZh": "How to Ensure a Fun, Safe and Welcoming Gaming Experience for Your Kids on XBOX This Holiday Season",
-          "url": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
-          "date": "2026-12-15"
+          "titleEn": "Gear Up For The Holidays With XBOX Accessories",
+          "titleZh": "Gear Up For The Holidays With XBOX Accessories",
+          "url": "https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/",
+          "date": "2026-12-21"
         }
       ]
     },
@@ -222,22 +222,22 @@
       "labelZh": "Epic",
       "items": [
         {
-          "titleEn": "Learn face rigging in Unreal Engine with the Face Rig Workshop",
-          "titleZh": "Learn face rigging in Unreal Engine with the Face Rig Workshop",
-          "url": "https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop",
-          "date": "2026-12-15"
+          "titleEn": "December Epic learning content: Unreal Canvas, Gaussian splats, and more",
+          "titleZh": "December Epic learning content: Unreal Canvas, Gaussian splats, and more",
+          "url": "https://www.unrealengine.com/learning/december-epic-learning-content-unreal-canvas-gaussian-splats-and-more",
+          "date": "2026-12-18"
         },
         {
-          "titleEn": "MetaHuman 5.9 Released!",
-          "titleZh": "MetaHuman 5.9 Released!",
-          "url": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
-          "date": "2026-12-10"
+          "titleEn": "On, Dasher! Inside Brown Bag Films’ all-in Unreal Engine pipeline",
+          "titleZh": "On, Dasher! Inside Brown Bag Films’ all-in Unreal Engine pipeline",
+          "url": "https://www.unrealengine.com/spotlights/on-dasher-inside-brown-bag-films-all-in-unreal-engine-pipeline",
+          "date": "2026-12-18"
         },
         {
-          "titleEn": "Unreal Engine 5.9 Released",
-          "titleZh": "Unreal Engine 5.9 Released",
-          "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274",
-          "date": "2026-12-10"
+          "titleEn": "Unreal Fest Returns to Seattle in June 2027: Call for Proposals Now Open",
+          "titleZh": "Unreal Fest Returns to Seattle in June 2027: Call for Proposals Now Open",
+          "url": "https://www.unrealengine.com/events/apply-to-present-at-unreal-fest-seattle-2027",
+          "date": "2026-12-17"
         }
       ]
     },
